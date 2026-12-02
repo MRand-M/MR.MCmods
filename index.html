@@ -1,53 +1,50 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome</title>
+    <title>Terms & Conditions</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Terms / Cookie Page -->
-    <div id="terms">
-        <div class="terms-box">
+    <main class="consent-container">
+        <div class="consent-box">
+
+            <div class="logo">WELCOME</div>
+
             <h1>Welcome</h1>
 
-            <p>
-                Before continuing, please review our
-                Terms of Service and Cookie Policy.
+            <p class="subtitle">
+                Please review our policies before continuing.
             </p>
 
-            <div class="terms-content">
-                <h3>Terms of Service</h3>
+            <div class="policy-content">
                 <p>
-                    Replace this text with your actual
-                    terms of service.
-                </p>
-
-                <h3>Cookie Policy</h3>
-                <p>
-                    Replace this text with your actual
-                    cookie policy.
+                    By accessing this website, you acknowledge that you have read
+                    and agree to our
+                    <a href="terms.html" target="_blank">Terms of Service</a>,
+                    <a href="privacy.html" target="_blank">Privacy Policy</a>,
+                    and
+                    <a href="cookies.html" target="_blank">Cookie Policy</a>.
                 </p>
             </div>
 
-            <button id="accept">ACCEPT</button>
+            <button id="accept">ACCEPT & CONTINUE</button>
+
+            <p class="footer">
+                © 2026 All Rights Reserved.
+            </p>
+
         </div>
-    </div>
+    </main>
 
-    <!-- Video -->
-    <video
-        id="myVideo"
-        playsinline
-        preload="auto"
-        disablepictureinpicture
-    >
-        <source src="video/video.mp4" type="video/mp4">
-        Your browser does not support HTML5 video.
-    </video>
-
-    <script src="script.js"></script>
+    <script>
+        document.getElementById("accept").addEventListener("click", () => {
+            window.location.href = "video.html";
+        });
+    </script>
 
 </body>
 </html>
