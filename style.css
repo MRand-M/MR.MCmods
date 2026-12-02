@@ -86,12 +86,3 @@ body {
 
     display: none;
 }
-
-.policy-content a {
-    color: #4da3ff;
-    text-decoration: underline;
-}
-
-.policy-content a:hover {
-    color: #80bdff;
-}
